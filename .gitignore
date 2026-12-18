@@ -1,0 +1,16 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local assistant interaction log is submitted, so keep it tracked.
+
+# Generated submission artifacts
+ridgeline-quote-desk.zip
+check_report.json
