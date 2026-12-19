@@ -1,0 +1,20 @@
+---
+- timestamp: "2026-12-18T23:35:00Z"
+- user_prompt: "/home/andres/orca/projects/ridgeline-quote-desk/ai_logging_prompt.txt"
+- assistant_response_summary: "Read ai_logging_prompt.txt, added project instructions in AGENTS.md for session-start context loading and append-only, secret-redacted response logging."
+- files_affected: "AGENTS.md, .chat-history/log.md"
+---
+- timestamp: "2026-12-18T23:38:00Z"
+- user_prompt: "analize the project, the files , and tell me yes if you undertand"
+- assistant_response_summary: "Reviewed the project inputs, catalog and customer data, answer keys, README, and checker requirements; confirmed the repo is a quote extraction and SKU matching challenge with deliverables and evaluation still absent."
+- files_affected: ".chat-history/log.md"
+---
+- timestamp: "2026-12-18T23:45:59Z"
+- user_prompt: "Build a pipeline with these stages: extraction, other RFQs, matching, and output; require clean code, SOLID, modularity, schema validation, error handling, no hardcoding, unit testing, observability, idempotency, and evaluation isolation; create me a spec.md"
+- assistant_response_summary: "Created spec.md defining pipeline architecture, validated quote-draft schema, extraction and matching policies for all six RFQs, deterministic error handling, observability, idempotency, evaluation isolation, tests, and acceptance criteria."
+- files_affected: "spec.md, .chat-history/log.md"
+---
+- timestamp: "2026-12-19T00:02:44Z"
+- user_prompt: "/goal /home/andres/orca/projects/ridgeline-quote-desk/spec.md , do it"
+- assistant_response_summary: "Implemented the spec: modular deterministic extraction and matching pipeline, validated schemas and CLI, six draft outputs, isolated evaluation, observability and idempotent writes, documentation, and 21 unit tests."
+- files_affected: "README.md, .chat-history/log.md, config.json, evaluation/results.json, outputs/rfq_01_email.json, outputs/rfq_02_clearwater.json, outputs/rfq_03_tricounty.json, outputs/rfq_04_handwritten.json, outputs/rfq_05_forwarded_chain.json, outputs/rfq_06_messy.json, pyproject.toml, requirements.txt, ridgeline-quote-desk.zip, src/quote_desk/__init__.py, src/quote_desk/__main__.py, src/quote_desk/cli.py, src/quote_desk/config.py, src/quote_desk/errors.py, src/quote_desk/evaluate.py, src/quote_desk/matching.py, src/quote_desk/models.py, src/quote_desk/pipeline.py, src/quote_desk/readers.py, src/quote_desk/repositories.py, tests/test_pipeline.py"

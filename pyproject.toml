@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ridgeline-quote-desk"
+version = "1.0.0"
+description = "Deterministic RFQ extraction and quote draft pipeline"
+requires-python = ">=3.10"
+dependencies = ["openpyxl>=3.1,<4", "PyMuPDF>=1.23,<2"]
+
+[project.scripts]
+ridgeline-quote-desk = "quote_desk.cli:main"
+ridgeline-quote-evaluate = "quote_desk.evaluate:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

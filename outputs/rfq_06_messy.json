@@ -1,0 +1,93 @@
+{
+  "rfq_id": "rfq_06_messy",
+  "customer_id": "C1008",
+  "customer_name": "Granite Peak Mining",
+  "lines": [
+    {
+      "line": 1,
+      "as_written": "bolts 3/8 x 1 1/2 gr5 - 300 (we usually get boxes)",
+      "quantity": 300.0,
+      "unit": null,
+      "ridgeline_part_number": "RL142504",
+      "match_method": "description",
+      "confidence": 0.931,
+      "needs_review": true,
+      "flags": [
+        "needs_human_review",
+        "unit_ambiguous"
+      ],
+      "note": "Count is stated, but the parenthetical does not establish whether it means pieces or boxes."
+    },
+    {
+      "line": 2,
+      "as_written": "nitrile gloves L - a few boxes",
+      "quantity": null,
+      "unit": "BX",
+      "ridgeline_part_number": "RL131850",
+      "match_method": "description",
+      "confidence": 0.882,
+      "needs_review": true,
+      "flags": [
+        "needs_human_review",
+        "ambiguous_match",
+        "unit_mismatch"
+      ],
+      "note": "Quantity is expressed as 'a few'; confirm exact quantity and package. Requested unit BX differs from catalog unit PR; confirm package conversion."
+    },
+    {
+      "line": 3,
+      "as_written": "NF-778812 x 4 (whatever you have thats equivalent)",
+      "quantity": null,
+      "unit": null,
+      "ridgeline_part_number": null,
+      "match_method": null,
+      "confidence": null,
+      "needs_review": true,
+      "flags": [
+        "needs_human_review"
+      ],
+      "note": "Requester permits an equivalent but does not define equivalence; confirm candidate."
+    },
+    {
+      "line": 4,
+      "as_written": "6205 bearings sealed qty 24",
+      "quantity": 24.0,
+      "unit": "EA",
+      "ridgeline_part_number": "RL104165",
+      "match_method": "description",
+      "confidence": 0.911,
+      "needs_review": true,
+      "flags": [
+        "missing_discriminating_attribute"
+      ]
+    },
+    {
+      "line": 5,
+      "as_written": "forklift tires 18x7-8 x4",
+      "quantity": 4.0,
+      "unit": null,
+      "ridgeline_part_number": null,
+      "match_method": null,
+      "confidence": null,
+      "needs_review": true,
+      "flags": [
+        "needs_human_review"
+      ],
+      "note": "No sufficiently supported catalog match was found; quote specialist review required."
+    },
+    {
+      "line": 6,
+      "as_written": "o-rings 214 buna",
+      "quantity": null,
+      "unit": "PK",
+      "ridgeline_part_number": "RL165909",
+      "match_method": "description",
+      "confidence": 0.926,
+      "needs_review": true,
+      "flags": [
+        "needs_human_review"
+      ],
+      "note": "Quantity could not be parsed with confidence."
+    }
+  ]
+}

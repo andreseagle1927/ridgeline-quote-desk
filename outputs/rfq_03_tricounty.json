@@ -1,0 +1,121 @@
+{
+  "rfq_id": "rfq_03_tricounty",
+  "customer_id": "C1010",
+  "customer_name": "Tri-County Water District",
+  "lines": [
+    {
+      "line": 1,
+      "as_written": "NF-220418 3/4 brass ball valve FP",
+      "quantity": 15.0,
+      "unit": "EA",
+      "ridgeline_part_number": "RL134741",
+      "match_method": "cross_reference",
+      "confidence": 0.68,
+      "needs_review": true,
+      "flags": [
+        "cross_reference_stale",
+        "low_confidence"
+      ],
+      "note": "Mapping is older than the configured 1095-day limit; verify it."
+    },
+    {
+      "line": 2,
+      "as_written": "NF-220420 1\" brass ball valve FP",
+      "quantity": 10.0,
+      "unit": "EA",
+      "ridgeline_part_number": "RL179507",
+      "match_method": "cross_reference",
+      "confidence": 0.96,
+      "needs_review": false,
+      "flags": []
+    },
+    {
+      "line": 3,
+      "as_written": "same as above but 1/2\" [context: 1\" brass ball valve FP] (same spec as line 2)",
+      "quantity": 10.0,
+      "unit": "EA",
+      "ridgeline_part_number": "RL172063",
+      "match_method": "description",
+      "confidence": 0.867,
+      "needs_review": true,
+      "flags": [
+        "ambiguous_match"
+      ]
+    },
+    {
+      "line": 4,
+      "as_written": "NF-118203 2\" flange gasket 150#",
+      "quantity": 40.0,
+      "unit": "EA",
+      "ridgeline_part_number": "RL118373",
+      "match_method": "cross_reference",
+      "confidence": 0.68,
+      "needs_review": true,
+      "flags": [
+        "cross_reference_stale",
+        "low_confidence"
+      ],
+      "note": "Mapping is older than the configured 1095-day limit; verify it."
+    },
+    {
+      "line": 5,
+      "as_written": "NF-118204 3\" flange gasket 150# (1/16 thk)",
+      "quantity": 40.0,
+      "unit": "EA",
+      "ridgeline_part_number": "RL124050",
+      "match_method": "cross_reference",
+      "confidence": 0.68,
+      "needs_review": true,
+      "flags": [
+        "cross_reference_note",
+        "cross_reference_stale",
+        "low_confidence"
+      ],
+      "note": "Cross-reference note: check thickness. Mapping is older than the configured 1095-day limit; verify it."
+    },
+    {
+      "line": 6,
+      "as_written": "NF-310077 AW46 hyd oil 5 gal",
+      "quantity": 6.0,
+      "unit": "EA",
+      "ridgeline_part_number": "RL107944",
+      "match_method": "cross_reference",
+      "confidence": 0.68,
+      "needs_review": true,
+      "flags": [
+        "cross_reference_stale",
+        "low_confidence"
+      ],
+      "note": "Mapping is older than the configured 1095-day limit; verify it. One explicitly described gallon pail corresponds to one catalog EA."
+    },
+    {
+      "line": 7,
+      "as_written": "NF-505512 20x20x2 pleated filter MERV 8 (cs of 12)",
+      "quantity": 4.0,
+      "unit": "CS",
+      "ridgeline_part_number": "RL149009",
+      "match_method": "cross_reference",
+      "confidence": 0.96,
+      "needs_review": false,
+      "flags": []
+    },
+    {
+      "line": 8,
+      "as_written": "NF-999120 Chlorine residual test kit (if available)",
+      "quantity": 2.0,
+      "unit": "EA",
+      "ridgeline_part_number": null,
+      "match_method": null,
+      "confidence": null,
+      "needs_review": true,
+      "flags": [
+        "needs_human_review",
+        "not_carried"
+      ],
+      "note": "No catalog or cross-reference match exists for the stated code; confirm whether the item is not carried."
+    }
+  ],
+  "non_item_rows": [
+    "Deliver to Plant 2, 4100 County Rd 9. Dock closes 2pm."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "threshold": 0.72,
+  "extraction_accuracy": 1.0,
+  "match_precision": 1.0,
+  "match_recall": 1.0,
+  "additional_metrics": {
+    "extraction_fact_definition": "RFQ line-count agreement plus per-line source phrase identity/order, quantity, and unit agreement",
+    "review_rate": 0.4211,
+    "expected_no_match_count": 2,
+    "correct_no_match_count": 2,
+    "per_rfq": {
+      "rfq_01_email": {
+        "line_count_expected": 5,
+        "line_count_actual": 5,
+        "extraction_fact_accuracy": 1.0,
+        "correct_matches": 4
+      },
+      "rfq_02_clearwater": {
+        "line_count_expected": 6,
+        "line_count_actual": 6,
+        "extraction_fact_accuracy": 1.0,
+        "correct_matches": 6
+      },
+      "rfq_03_tricounty": {
+        "line_count_expected": 8,
+        "line_count_actual": 8,
+        "extraction_fact_accuracy": 1.0,
+        "correct_matches": 7
+      }
+    }
+  }
+}

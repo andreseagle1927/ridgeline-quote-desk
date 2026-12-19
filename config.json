@@ -1,0 +1,35 @@
+{
+  "paths": {
+    "rfq_dir": "rfqs",
+    "customers": "customers.csv",
+    "products": "products.csv",
+    "cross_reference": "cross_reference.csv",
+    "output_dir": "outputs"
+  },
+  "matching": {
+    "review_threshold": 0.72,
+    "minimum_description_score": 0.34,
+    "minimum_candidate_margin": 0.08,
+    "cross_reference_max_age_days": 1095,
+    "description_coverage_weight": 0.72,
+    "description_precision_weight": 0.28,
+    "numeric_attribute_weight": 0.30,
+    "confidence_base": 0.48,
+    "confidence_slope": 0.50,
+    "confidence_cap": 0.94,
+    "cross_reference_confidence": 0.96,
+    "cross_reference_caution_confidence": 0.68,
+    "reference_as_of_date": "2026-12-18"
+  },
+  "logging": {
+    "level": "INFO"
+  },
+  "rfqs": [
+    {"id": "rfq_01_email", "file": "rfq_01_email.txt", "format": "text"},
+    {"id": "rfq_02_clearwater", "file": "rfq_02_clearwater.pdf", "format": "pdf"},
+    {"id": "rfq_03_tricounty", "file": "rfq_03_tricounty.xlsx", "format": "xlsx"},
+    {"id": "rfq_04_handwritten", "file": "rfq_04_handwritten.png", "format": "image_stub"},
+    {"id": "rfq_05_forwarded_chain", "file": "rfq_05_forwarded_chain.txt", "format": "forwarded_text"},
+    {"id": "rfq_06_messy", "file": "rfq_06_messy.txt", "format": "messy_text"}
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "rfq_id": "rfq_04_handwritten",
+  "customer_id": null,
+  "customer_name": null,
+  "lines": [
+    {
+      "line": 1,
+      "as_written": "Handwritten RFQ image; item details require OCR or vision review.",
+      "quantity": null,
+      "unit": null,
+      "ridgeline_part_number": null,
+      "match_method": null,
+      "confidence": null,
+      "needs_review": true,
+      "flags": [
+        "stub",
+        "needs_human_review"
+      ],
+      "note": "Photo source: needs OCR or a vision model; a quote specialist must transcribe and verify the requested items."
+    }
+  ]
+}
