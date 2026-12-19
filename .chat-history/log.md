@@ -58,3 +58,18 @@
 - user_prompt: "- Cost and latency: No LLM means no inference charge. In the recent local run, processing took about 0.07–0.33 seconds per RFQ; production infrastructure costs aren’t estimated. confirm this"
 - assistant_response_summary: "Confirmed no LLM inference is used and measured 0–0.20 seconds per RFQ in a fresh no-write run. Corrected README's stale threshold value from 0.72 to the configured 0.80."
 - files_affected: "README.md, .chat-history/log.md, ridgeline-quote-desk.zip"
+---
+- timestamp: "2026-12-19T00:18:02Z"
+- user_prompt: "how much resources do we need for 400 requests for quotes (RFQs) arrive each week"
+- assistant_response_summary: "Estimated compute from the measured no-write run and human review volume from the six sample drafts; called out that production intake and memory sizing are not benchmarked."
+- files_affected: ".chat-history/log.md"
+---
+- timestamp: "2026-12-19T00:20:23Z"
+- user_prompt: "which comands should i apply to achieve this \"Run your finished pipeline on all six sample RFQs and show the files it writes to outputs/\""
+- assistant_response_summary: "Provided the dependency install, full six-RFQ pipeline command, and output listing command from the project root."
+- files_affected: ".chat-history/log.md"
+---
+- timestamp: "2026-12-19T00:22:43Z"
+- user_prompt: "andres@Ubuntu-2204-jammy-amd64-base:~/orca/projects/ridgeline-quote-desk$ python3 check_submission.py; Result: 0 FAIL, 2 WARN. Format checks passed. Zip written: ridgeline-quote-desk.zip (310 KB)"
+- assistant_response_summary: "Explained that all submission checks passed; warnings are the changed interaction log and commits not pushed to a remote branch."
+- files_affected: ".chat-history/log.md"
