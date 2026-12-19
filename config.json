@@ -7,7 +7,7 @@
     "output_dir": "outputs"
   },
   "matching": {
-    "review_threshold": 0.72,
+    "review_threshold": 0.85,
     "minimum_description_score": 0.34,
     "minimum_candidate_margin": 0.08,
     "cross_reference_max_age_days": 1095,

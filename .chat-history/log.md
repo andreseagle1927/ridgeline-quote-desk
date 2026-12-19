@@ -18,3 +18,13 @@
 - user_prompt: "/goal /home/andres/orca/projects/ridgeline-quote-desk/spec.md , do it"
 - assistant_response_summary: "Implemented the spec: modular deterministic extraction and matching pipeline, validated schemas and CLI, six draft outputs, isolated evaluation, observability and idempotent writes, documentation, and 21 unit tests."
 - files_affected: "README.md, .chat-history/log.md, config.json, evaluation/results.json, outputs/rfq_01_email.json, outputs/rfq_02_clearwater.json, outputs/rfq_03_tricounty.json, outputs/rfq_04_handwritten.json, outputs/rfq_05_forwarded_chain.json, outputs/rfq_06_messy.json, pyproject.toml, requirements.txt, ridgeline-quote-desk.zip, src/quote_desk/__init__.py, src/quote_desk/__main__.py, src/quote_desk/cli.py, src/quote_desk/config.py, src/quote_desk/errors.py, src/quote_desk/evaluate.py, src/quote_desk/matching.py, src/quote_desk/models.py, src/quote_desk/pipeline.py, src/quote_desk/readers.py, src/quote_desk/repositories.py, tests/test_pipeline.py"
+---
+- timestamp: "2026-12-19T00:05:24Z"
+- user_prompt: "now, which is the threshold ?"
+- assistant_response_summary: "Confirmed the configured review confidence threshold is 0.72 (72%)."
+- files_affected: ".chat-history/log.md"
+---
+- timestamp: "2026-12-19T00:06:48Z"
+- user_prompt: "make the thershold 85% , and run again, and explain me how it went briefly /home/andres/orca/projects/ridgeline-quote-desk/Pasted text(7) (1).txt"
+- assistant_response_summary: "Raised review_threshold to 0.85, regenerated all six drafts and evaluation results, reran the 21-test suite, and regenerated the submission archive. Evaluation remained 1.0 for extraction accuracy, match precision, and match recall."
+- files_affected: "config.json, evaluation/results.json, outputs/rfq_01_email.json, outputs/rfq_02_clearwater.json, outputs/rfq_03_tricounty.json, outputs/rfq_04_handwritten.json, outputs/rfq_05_forwarded_chain.json, outputs/rfq_06_messy.json, .chat-history/log.md, ridgeline-quote-desk.zip"

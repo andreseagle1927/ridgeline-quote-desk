@@ -35,7 +35,8 @@
       "confidence": 0.787,
       "needs_review": true,
       "flags": [
-        "discontinued_replaced"
+        "discontinued_replaced",
+        "low_confidence"
       ],
       "note": "Matched discontinued RL150432; catalog replacement is RL120374."
     },
@@ -47,8 +48,10 @@
       "ridgeline_part_number": "RL194646",
       "match_method": "description",
       "confidence": 0.749,
-      "needs_review": false,
-      "flags": []
+      "needs_review": true,
+      "flags": [
+        "low_confidence"
+      ]
     },
     {
       "line": 5,
