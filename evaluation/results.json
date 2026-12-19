@@ -1,5 +1,5 @@
 {
-  "threshold": 0.85,
+  "threshold": 0.8,
   "extraction_accuracy": 1.0,
   "match_precision": 1.0,
   "match_recall": 1.0,

@@ -28,3 +28,13 @@
 - user_prompt: "make the thershold 85% , and run again, and explain me how it went briefly /home/andres/orca/projects/ridgeline-quote-desk/Pasted text(7) (1).txt"
 - assistant_response_summary: "Raised review_threshold to 0.85, regenerated all six drafts and evaluation results, reran the 21-test suite, and regenerated the submission archive. Evaluation remained 1.0 for extraction accuracy, match precision, and match recall."
 - files_affected: "config.json, evaluation/results.json, outputs/rfq_01_email.json, outputs/rfq_02_clearwater.json, outputs/rfq_03_tricounty.json, outputs/rfq_04_handwritten.json, outputs/rfq_05_forwarded_chain.json, outputs/rfq_06_messy.json, .chat-history/log.md, ridgeline-quote-desk.zip"
+---
+- timestamp: "2026-12-19T00:08:11Z"
+- user_prompt: "the evaluator agent says this: \"we ran another one , verify , how it went ? and tellm e your opinion\n\nThe threshold change to 0.85 took effect: I recalculated the evaluation in memory without writing files. The answer-key metrics remain 1.0, while the review rate rises from 42.11% to 47.37%. The saved outputs match what the current pipeline generates.\n\nTwo artifacts are stale: evaluation/results.json still reports threshold 0.72, and the ZIP predates the config change. The higher threshold also doesn’t fix the RFQ 6 glove mismatch: it still proposes RL131850 at 0.882 confidence, though it correctly requires review.\n\nMy take: the change makes the system more cautious, but the perfect scores still cover only RFQs 1–3 and don’t measure whether confidence is trustworthy. I didn’t modify anything.\""
+- assistant_response_summary: "Verified the saved config, results, all six drafts, and ZIP against an in-memory run: all thresholds are 0.85, artifacts match, ZIP checker has zero failures, and output drafts are current. Confirmed RFQ 06 glove candidate remains ambiguous and needs human review."
+- files_affected: ".chat-history/log.md"
+---
+- timestamp: "2026-12-19T00:10:03Z"
+- user_prompt: "leave the therhold at 0.8"
+- assistant_response_summary: "Set review_threshold to 0.80, regenerated all six drafts and evaluation results, and reran all 21 tests successfully. Evaluation remains 1.0 on keyed metrics; review rate is 47.37%."
+- files_affected: "config.json, evaluation/results.json, outputs/rfq_01_email.json, outputs/rfq_02_clearwater.json, outputs/rfq_03_tricounty.json, outputs/rfq_04_handwritten.json, outputs/rfq_05_forwarded_chain.json, outputs/rfq_06_messy.json, .chat-history/log.md, ridgeline-quote-desk.zip"
